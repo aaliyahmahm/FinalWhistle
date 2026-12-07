@@ -2,7 +2,11 @@
 Native Java Android game. Five shots; three goals to win. Keeper picks randomly. Secret name: GoldenBoot. Personal best persists locally.
 
 ## Setup
-Create an Android Studio **Empty Views Activity** project (Java, package `com.example.finalwhistle`, minimum SDK 23). Close the project. Replace its `app/src/main` directory with this archive's `app/src/main` directory. Keep the generated Gradle wrapper and build configuration (ensure namespace and applicationId match). Reopen, sync, and run. Alternatively copy the archive's root Gradle files into the generated project if using Gradle 8.9 / AGP 8.7.3 and SDK 35. No external libraries required.
+1. Download or clone this GitHub repository.
+2. Open the FinalWhistle project folder in Android Studio.
+3. Allow Gradle to sync and install any required dependencies.
+4. Select an Android emulator or physical Android device.
+5. Click Run to launch the game.
 
 ## Challenges
 1 restart; 2 saved instance state; 3 results activity and intent extras; 4 outcomes array; 5 player name; 6 GoldenBoot; 7 toolbar; 8 ACTION_SEND; 12 custom onDraw; 13 pitch shapes; 14 ball animation; 15 AnimatorSet; 17 icon; 18 dynamic scoreboard.
